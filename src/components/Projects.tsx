@@ -184,7 +184,7 @@ export function Projects() {
             
             <div className="bg-card p-6 md:p-8 rounded-xl shadow-2xl border border-white/5 mb-6 text-left w-full lg:-mr-12 lg:hover:border-accent/30 transition-colors">
               <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-                A live full-stack architectural prototype demonstrating server-driven layout control and per-customer section ranking for e-commerce storefronts. The backend exposes REST endpoints that let the server decide storefront section order per customer rather than hardcoding layout on the client. Deployed on Railway (backend) and Vercel (frontend).
+                A live full-stack architectural prototype demonstrating server-driven layout control and per-customer section ranking for e-commerce storefronts. Implemented a weighted scoring algorithm to rank storefront sections per customer based on browsing and purchase signals, exposing ranked output through a dedicated REST endpoint consumed by the frontend layout renderer. Backend built on Java 21 and Spring Boot 3.2, deployed on Railway with Supabase/PostgreSQL for persistence and Vercel for frontend.
               </p>
             </div>
 

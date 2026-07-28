@@ -13,8 +13,11 @@ const terminalLines = [
   { type: "command", text: "$ cd NullAway && mvn verify" },
   { type: "success", text: "✅ PR #1546 merged by Manu Sridharan" },
   { type: "blank", text: "" },
-  { type: "command", text: "$ cd logbook && ./gradlew test" },
-  { type: "success", text: "✅ PR #2301 merged by lukasniemeier-zalando" },
+  { type: "command", text: "$ cd zalando/logbook" },
+  { type: "success", text: "✅ PR #2301 merged — StatusCodeBasedSink" },
+  { type: "success", text: "✅ PR #2327 merged — ConditionalOnClass guard" },
+  { type: "success", text: "✅ PR #2326 merged — JSON formatter fix" },
+  { type: "success", text: "✅ PR #2328 merged — CachingHttpResponse fix" },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd adyen-java-api-library" },
   { type: "success", text: "✅ PR #1952 merged" },
@@ -137,7 +140,7 @@ export function Terminal() {
         </div>
 
         {/* Terminal body */}
-        <div className="p-5 font-mono text-sm h-[340px] overflow-hidden">
+        <div className="p-5 font-mono text-sm h-[440px] overflow-hidden">
           {displayedLines.map((line, i) => (
             <div key={`${cycleKey}-${i}`} className="min-h-[1.5rem]">
               {line.type === "blank" ? (

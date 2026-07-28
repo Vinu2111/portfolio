@@ -22,9 +22,27 @@ const contributions = [
   {
     repo: "zalando/logbook",
     repoUrl: "https://github.com/zalando/logbook",
-    prUrl: "https://github.com/zalando/logbook/pull/2301",
-    status: "Merged",
-    description: "Implemented StatusCodeBasedSink and LevelBasedHttpLogWriter. Enables HTTP status-code-aware log levels (2xx/3xx at TRACE, 4xx at WARN, 5xx at ERROR). Merged by core maintainers kasmarian and lukasniemeier-zalando.",
+    status: "Merged (4 PRs)",
+    description: (
+      <div className="flex flex-col gap-2">
+        <span>Four merged PRs into Zalando&apos;s production HTTP logging library:</span>
+        <ul className="space-y-1.5 mt-1 list-none">
+          <li>
+            <a href="https://github.com/zalando/logbook/pull/2301" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">→ PR #2301</a> — Implemented StatusCodeBasedSink and LevelBasedHttpLogWriter for HTTP status-code-aware log levels (2xx→TRACE, 4xx→WARN, 5xx→ERROR)
+          </li>
+          <li>
+            <a href="https://github.com/zalando/logbook/pull/2327" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">→ PR #2327</a> — Added ConditionalOnClass autoconfiguration guard for LogbookClientHttpRequestInterceptor
+          </li>
+          <li>
+            <a href="https://github.com/zalando/logbook/pull/2326" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">→ PR #2326</a> — Fixed JSON formatter incorrectly processing non-JSON response bodies
+          </li>
+          <li>
+            <a href="https://github.com/zalando/logbook/pull/2328" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">→ PR #2328</a> — Fixed CachingHttpResponse dropping request attributes on cache hit
+          </li>
+        </ul>
+        <span className="mt-1">All merged by Zalando core maintainers kasmarian and lukasniemeier-zalando in 2026.</span>
+      </div>
+    ),
   },
   {
     repo: "adyen/adyen-java-api-library",
@@ -94,12 +112,12 @@ export function OpenSource() {
                 <div
                   className={cn(
                     "flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono border",
-                    item.status === "Merged" 
+                    item.status.startsWith("Merged")
                       ? "bg-emerald-500/10 text-emerald-400 border-emerald-500/20"
                       : "bg-amber-500/10 text-amber-400 border-amber-500/20"
                   )}
                 >
-                  {item.status === "Merged" ? (
+                  {item.status.startsWith("Merged") ? (
                     <CheckCircle2 className="w-3 h-3" />
                   ) : (
                     <Clock className="w-3 h-3" />
@@ -118,18 +136,20 @@ export function OpenSource() {
                   {item.repo}
                   <ExternalLink className="w-4 h-4 opacity-0 -translate-x-2 group-hover/link:opacity-100 group-hover/link:translate-x-0 transition-all" />
                 </a>
-                <p className="text-gray-400 text-sm leading-relaxed flex-1">
+                <div className="text-gray-400 text-sm leading-relaxed flex-1">
                   {item.description}
-                </p>
-                <a
-                  href={item.prUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 mt-5 pt-4 border-t border-white/5 text-accent font-mono text-sm hover:gap-3 transition-all group/pr"
-                >
-                  View PR
-                  <ArrowUpRight className="w-4 h-4 group-hover/pr:translate-x-0.5 group-hover/pr:-translate-y-0.5 transition-transform" />
-                </a>
+                </div>
+                {item.prUrl && (
+                  <a
+                    href={item.prUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 mt-5 pt-4 border-t border-white/5 text-accent font-mono text-sm hover:gap-3 transition-all group/pr"
+                  >
+                    View PR
+                    <ArrowUpRight className="w-4 h-4 group-hover/pr:translate-x-0.5 group-hover/pr:-translate-y-0.5 transition-transform" />
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}
