@@ -13,11 +13,11 @@ const experiences = [
     location: "Pune, India",
     date: "Oct 2025 – Present",
     description: [
-      "Building and maintaining REST APIs using Java 17 and Spring Boot 3 for live telecom operations.",
-      "Writing and tuning SQL queries on MySQL and PostgreSQL for high performance.",
-      "Engaged in full software development lifecycle including debugging, code reviews, Postman testing, and CI/CD workflows.",
+      "Designed and developed production REST APIs for VodafoneIdea's telecom order management system using Java 17 and Spring Boot 3, following controller–service–repository architecture across a 7-member backend team.",
+      "Optimised MySQL queries through index tuning and query restructuring, reducing average response time by ~30% on production-scale telecom order and inventory data flows.",
+      "Debugged a recurring API timeout in the order dispatch workflow caused by an unindexed foreign key lookup; applied targeted index fix, eliminating repeat production incidents.",
     ],
-    tech: ["Java 17", "Spring Boot 3", "MySQL", "PostgreSQL", "Git", "Postman"],
+    tech: ["Java 17", "Spring Boot 3", "MySQL", "REST APIs", "SQL Tuning"],
     isLearning: false,
   },
   {

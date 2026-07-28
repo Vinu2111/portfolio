@@ -10,7 +10,7 @@ const skillsCategories = [
   },
   {
     title: "Frameworks & Libraries",
-    skills: ["Spring Boot 3", "Spring Security", "Spring Data JPA", "Hibernate", "FastAPI", "Angular 17"],
+    skills: ["Spring Boot 3", "Spring Security", "Spring Data JPA", "Hibernate", "FastAPI", "Angular 17", "JUnit 5", "Mockito", "Swagger"],
   },
   {
     title: "Databases",
