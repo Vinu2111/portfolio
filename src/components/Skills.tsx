@@ -26,7 +26,7 @@ const skillsCategories = [
   },
   {
     title: "6G / AI",
-    skills: ["NVIDIA Sionna SDK", "NVIDIA AI Aerial", "6G Developer Program"],
+    skills: ["NVIDIA AI Aerial", "6G Developer Program", "NGC Cloud"],
   }
 ];
 
@@ -92,6 +92,10 @@ export function Skills() {
             <div className="bg-card border border-white/10 p-5 rounded-xl hover:border-accent/40 transition-colors">
               <p className="text-white font-bold text-lg">Spring Boot Development</p>
               <p className="text-sm font-mono text-gray-400 mt-1">Issued by Scaler Academy</p>
+            </div>
+            <div className="bg-card border border-white/10 p-5 rounded-xl hover:border-accent/40 transition-colors">
+              <p className="text-white font-bold text-lg">NVIDIA Generative AI</p>
+              <p className="text-sm font-mono text-gray-400 mt-1">Issued by NVIDIA</p>
             </div>
           </div>
         </motion.div>

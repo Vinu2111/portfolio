@@ -58,9 +58,9 @@ export function NvidiaProgram() {
                     <div className="bg-[#111]/50 border border-white/5 rounded-xl p-4 flex items-start gap-4">
                       <Cpu className="w-6 h-6 text-[#76b900] mt-1 shrink-0" />
                       <div>
-                        <h4 className="text-white font-bold mb-1">NVIDIA Sionna Core</h4>
+                        <h4 className="text-white font-bold mb-1">AI Aerial Telecom Platform</h4>
                         <p className="text-gray-400 text-sm">
-                          Actively building on the world&apos;s most downloaded 6G library (200K+ downloads, 540+ papers), used daily by Nokia, Ericsson, Qualcomm & Samsung.
+                          Exploring next-generation telecom radio access networks, GPU-accelerated computing, and high-throughput network architectures.
                         </p>
                       </div>
                     </div>
@@ -68,9 +68,9 @@ export function NvidiaProgram() {
                     <div className="bg-[#111]/50 border border-white/5 rounded-xl p-4 flex items-start gap-4">
                       <Zap className="w-6 h-6 text-[#76b900] mt-1 shrink-0" />
                       <div>
-                        <h4 className="text-white font-bold mb-1">Sionna Visualizer</h4>
+                        <h4 className="text-white font-bold mb-1">5-Year NGC Access</h4>
                         <p className="text-gray-400 text-sm">
-                          This program directly led to building Sionna Visualizer — the first public visualization dashboard on top of NVIDIA Sionna.
+                          Granted enterprise access to NVIDIA GPU Cloud (NGC) high-performance clusters, specialized telecom models, and accelerated SDKs.
                         </p>
                       </div>
                     </div>

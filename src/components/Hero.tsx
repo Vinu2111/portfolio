@@ -72,7 +72,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="text-lg text-gray-400 max-w-2xl mb-10 leading-relaxed"
             >
-              I&apos;m a Java Backend Engineer at Wipro building enterprise-grade REST APIs for VodafoneIdea. I actively contribute to open source at Zalando (4 merged PRs), Adyen, Picnic, and Uber — and built the first public visualization dashboard for NVIDIA Sionna.
+              I&apos;m a Java Backend Engineer at Wipro building production REST APIs for VodafoneIdea&apos;s telecom order management system. Outside work, I actively contribute to open-source Java projects across Zalando, Adyen, and Picnic (6 merged PRs), with in-progress contributions to LINE Armeria, OpenRewrite, and Kestra.
             </motion.p>
 
             <motion.div
