@@ -21,21 +21,6 @@ const experiences = [
     isLearning: false,
   },
   {
-    role: "Java Full Stack Development",
-    company: "AccioJob",
-    companyUrl: "https://acciojob.com",
-    client: "Self-Directed Upskilling",
-    location: "Remote",
-    date: "Apr 2025 – Oct 2025",
-    description: [
-      "Completed intensive Java Full Stack Developer course covering Core Java, Spring Boot, DSA, and System Design.",
-      "Used this period to deepen backend engineering fundamentals and prepare for product company interviews.",
-      "Actively built projects and started open source contribution journey.",
-    ],
-    tech: ["Core Java", "Spring Boot", "DSA", "System Design"],
-    isLearning: true,
-  },
-  {
     role: "Technical Network Engineer",
     company: "Tech Mahindra",
     companyUrl: null,

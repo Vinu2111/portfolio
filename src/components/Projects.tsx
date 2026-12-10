@@ -33,12 +33,12 @@ export function Projects() {
           {/* Project Preview */}
           <div className="lg:col-span-7 relative h-[360px] md:h-[440px] rounded-xl overflow-hidden group border border-white/10 hover:border-accent/50 transition-colors shadow-2xl shadow-accent/5">
             {/* Window header */}
-            <div className="absolute top-0 left-0 right-0 z-20 bg-[#161616] border-b border-white/5 px-4 py-2.5 flex items-center gap-2">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f57]" />
-              <div className="w-2.5 h-2.5 rounded-full bg-[#febc2e]" />
-              <div className="w-2.5 h-2.5 rounded-full bg-[#28c840]" />
-              <span className="ml-2 text-xs font-mono text-gray-500">Store Layout & Ranking Engine</span>
-              <span className="ml-auto text-xs font-mono text-accent/70">picnic-store-intelligence.vercel.app</span>
+            <div className="absolute top-0 left-0 right-0 z-20 bg-[#161616] border-b border-white/5 px-4 py-2.5 flex items-center gap-2 min-w-0">
+              <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f57] shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-[#febc2e] shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-[#28c840] shrink-0" />
+              <span className="ml-2 text-xs font-mono text-gray-500 hidden sm:inline shrink-0">Store Layout &amp; Ranking Engine</span>
+              <span className="ml-auto text-xs font-mono text-accent/70 truncate">picnic-store-intelligence.vercel.app</span>
             </div>
 
             {/* Interactive Preview Frame */}

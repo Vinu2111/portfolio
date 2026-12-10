@@ -72,7 +72,8 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="text-lg text-gray-400 max-w-2xl mb-10 leading-relaxed"
             >
-              I&apos;m a Java Backend Engineer at Wipro building production REST APIs for VodafoneIdea&apos;s telecom order management system. Outside work, I actively contribute to open-source Java projects across Zalando, Adyen, and Picnic (6 merged PRs), with in-progress contributions to LINE Armeria, OpenRewrite, and Kestra.
+              {/* Keep bio aligned with 9 merged PRs across 4 projects */}
+              I&apos;m a Java Backend Developer at Wipro building REST APIs with Java 17 and Spring Boot 3 for a telecom order management system across a 7-member backend team. Outside work, I have 9 merged PRs across 4 projects: Zalando Logbook, LINE Armeria, Picnic Error Prone Support, and Adyen Java API Library.
             </motion.p>
 
             <motion.div
@@ -91,7 +92,7 @@ export function Hero() {
                 <span className="font-mono text-sm">GitHub</span>
               </a>
               <a
-                href="https://linkedin.com/in/vinayakgote"
+                href="https://www.linkedin.com/in/vinayakgote"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-6 py-3 bg-card hover:bg-card-hover border border-white/10 rounded-md transition-all hover:border-accent group"

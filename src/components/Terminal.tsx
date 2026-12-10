@@ -3,30 +3,27 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
+// Reflects only the 9 merged PRs across the 4 open-source projects
 const terminalLines = [
   { type: "command", text: "$ git clone github.com/Vinu2111" },
   { type: "output", text: "Cloning into 'open-source-contributions'..." },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd zalando/logbook && ./mvnw test" },
-  { type: "success", text: "✅ PR #2301 merged — StatusCodeBasedSink (2xx→TRACE, 4xx→WARN, 5xx→ERROR)" },
-  { type: "success", text: "✅ PR #2327 merged — ConditionalOnClass autoconfiguration guard" },
+  { type: "success", text: "✅ PR #2301 merged — status-code-aware HTTP logging" },
   { type: "success", text: "✅ PR #2326 merged — JSON formatter non-JSON body fix" },
+  { type: "success", text: "✅ PR #2327 merged — @ConditionalOnClass guard without spring-web" },
   { type: "success", text: "✅ PR #2328 merged — CachingHttpResponse attribute fix" },
-  { type: "review", text: "⏳ PR #2442 under review — Bound in-memory buffering (DoS fix)" },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd line/armeria && ./gradlew test" },
-  { type: "review", text: "⏳ PR #7120 under review (35 comments) — TLS 1.3 HTTP/2 ciphers" },
-  { type: "review", text: "⏳ PR #7126 open — HTTP/2 stream reset in serviceWorkerGroup" },
+  { type: "success", text: "✅ PR #7120 merged — HTTP/2 cipher validation for TLS 1.3" },
+  { type: "success", text: "✅ PR #7126 merged — HTTP/2 error handling on service exception" },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd error-prone-support && mvn test" },
-  { type: "success", text: "✅ PR #2275 merged — Refaster rule Optional.of(x).orElse(y)" },
-  { type: "review", text: "⏳ PR #2291 under review (42 comments) — CollectorMutability" },
+  { type: "success", text: "✅ PR #2275 merged — Optional.of(x).orElse(y) rule" },
+  { type: "success", text: "✅ PR #2291 merged — CollectorMutability JDK unmodifiable collectors" },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd adyen-java-api-library" },
-  { type: "success", text: "✅ PR #1952 merged — createBaseURL regex fix (shipped v42.0.0)" },
-  { type: "blank", text: "" },
-  { type: "command", text: "$ cd picnic-store-intelligence && ./mvnw spring-boot:run" },
-  { type: "success", text: "✅ Live at picnic-store-intelligence.vercel.app" },
+  { type: "success", text: "✅ PR #1952 merged — URL builder regex fix (shipped in v42.0.0)" },
 ];
 
 export function Terminal() {
