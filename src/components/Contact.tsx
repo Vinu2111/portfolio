@@ -33,7 +33,7 @@ export function Contact() {
             <FaGithub className="w-5 h-5" />
           </a>
           <a
-            href="https://linkedin.com/in/vinayakgote"
+            href="https://www.linkedin.com/in/vinayakgote"
             target="_blank"
             rel="noopener noreferrer"
             className="w-12 h-12 rounded-full bg-card border border-white/10 flex items-center justify-center text-gray-400 hover:text-accent hover:border-accent hover:shadow-[0_0_15px_rgba(0,255,136,0.15)] transition-all"
@@ -68,7 +68,7 @@ export function Contact() {
         
         <div className="pt-12 border-t border-white/5 mt-12 max-w-lg mx-auto">
           <p className="text-gray-400 mb-6 italic">
-            &ldquo;I write about backend engineering, open source, and 6G technology.&rdquo;
+            &ldquo;I write about backend engineering and open source.&rdquo;
           </p>
           <div className="flex justify-center gap-6">
             <a

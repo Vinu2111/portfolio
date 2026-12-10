@@ -89,14 +89,6 @@ export function Skills() {
               <p className="text-white font-bold text-lg">AWS Certified Cloud Practitioner</p>
               <p className="text-sm font-mono text-gray-400 mt-1">Issued by Amazon Web Services, Jan 2026</p>
             </div>
-            <div className="bg-card border border-white/10 p-5 rounded-xl hover:border-accent/40 transition-colors">
-              <p className="text-white font-bold text-lg">Spring Boot Development</p>
-              <p className="text-sm font-mono text-gray-400 mt-1">Issued by Scaler Academy</p>
-            </div>
-            <div className="bg-card border border-white/10 p-5 rounded-xl hover:border-accent/40 transition-colors">
-              <p className="text-white font-bold text-lg">NVIDIA Generative AI</p>
-              <p className="text-sm font-mono text-gray-400 mt-1">Issued by NVIDIA</p>
-            </div>
           </div>
         </motion.div>
 

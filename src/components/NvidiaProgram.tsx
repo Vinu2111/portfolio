@@ -51,7 +51,7 @@ export function NvidiaProgram() {
                   </h2>
 
                   <p className="text-gray-300 text-lg mb-8 leading-relaxed max-w-2xl">
-                    One of the select developers globally chosen for this prestigious program, granted 5-year NGC (NVIDIA GPU Cloud) access to build the future of telecom.
+                    Member of NVIDIA&apos;s AI Aerial / 6G Developer Program, with 5-year NGC (NVIDIA GPU Cloud) access for telecom development.
                   </p>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

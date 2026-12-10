@@ -7,7 +7,7 @@ const spaceMono = Space_Mono({ weight: ["400", "700"], subsets: ["latin"], varia
 
 export const metadata: Metadata = {
   title: "Vinayak Gote | Java Backend Developer & Open Source Contributor",
-  description: "Portfolio of Vinayak Gote, Java Backend Engineer at Wipro, NVIDIA AI Aerial Developer, and open source contributor to Zalando, Adyen, Picnic, and LINE Armeria.",
+  description: "Portfolio of Vinayak Gote, Java Backend Developer at Wipro, NVIDIA AI Aerial / 6G Developer Program member, with 9 merged PRs across 4 projects: Zalando Logbook, LINE Armeria, Picnic Error Prone Support, and Adyen Java API Library.",
 };
 
 export default function RootLayout({
