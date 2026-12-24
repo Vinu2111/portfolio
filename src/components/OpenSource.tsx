@@ -16,13 +16,18 @@ interface ProjectContributions {
   prs: MergedPr[];
 }
 
-// Source of truth: 9 merged PRs across 4 projects
+// Source of truth: 12 merged PRs across 5 projects
 const mergedProjects: ProjectContributions[] = [
   {
     name: "Zalando Logbook",
     repo: "zalando/logbook",
     repoUrl: "https://github.com/zalando/logbook",
     prs: [
+      {
+        number: "#2442",
+        url: "https://github.com/zalando/logbook/pull/2442",
+        summary: "Bounds in-memory request and response buffering in servlet integrations.",
+      },
       {
         number: "#2301",
         url: "https://github.com/zalando/logbook/pull/2301",
@@ -46,36 +51,41 @@ const mergedProjects: ProjectContributions[] = [
     ],
   },
   {
-    name: "LINE Armeria",
-    repo: "line/armeria",
-    repoUrl: "https://github.com/line/armeria",
-    prs: [
-      {
-        number: "#7120",
-        url: "https://github.com/line/armeria/pull/7120",
-        summary: "Fixes HTTP/2 cipher validation for TLS 1.3-only setups.",
-      },
-      {
-        number: "#7126",
-        url: "https://github.com/line/armeria/pull/7126",
-        summary: "HTTP/2 error handling, so clients get a proper response instead of a stream reset when a service throws.",
-      },
-    ],
-  },
-  {
     name: "Picnic Error Prone Support",
     repo: "PicnicSupermarket/error-prone-support",
     repoUrl: "https://github.com/PicnicSupermarket/error-prone-support",
     prs: [
       {
-        number: "#2275",
-        url: "https://github.com/PicnicSupermarket/error-prone-support/pull/2275",
-        summary: "Adds a rule for the Optional.of(x).orElse(y) pattern.",
+        number: "#2533",
+        url: "https://github.com/PicnicSupermarket/error-prone-support/pull/2533",
+        summary: "Fixes LexicographicalAnnotationListing crash on JDK 27 by skipping compiler-mandated declarations.",
       },
       {
         number: "#2291",
         url: "https://github.com/PicnicSupermarket/error-prone-support/pull/2291",
         summary: "CollectorMutability now suggests JDK unmodifiable collectors.",
+      },
+      {
+        number: "#2275",
+        url: "https://github.com/PicnicSupermarket/error-prone-support/pull/2275",
+        summary: "Adds a rule for the Optional.of(x).orElse(y) pattern.",
+      },
+    ],
+  },
+  {
+    name: "LINE Armeria",
+    repo: "line/armeria",
+    repoUrl: "https://github.com/line/armeria",
+    prs: [
+      {
+        number: "#7126",
+        url: "https://github.com/line/armeria/pull/7126",
+        summary: "HTTP/2 error handling, so clients get a proper response instead of a stream reset when a service throws.",
+      },
+      {
+        number: "#7120",
+        url: "https://github.com/line/armeria/pull/7120",
+        summary: "Fixes HTTP/2 cipher validation for TLS 1.3-only setups.",
       },
     ],
   },
@@ -88,6 +98,18 @@ const mergedProjects: ProjectContributions[] = [
         number: "#1952",
         url: "https://github.com/adyen/adyen-java-api-library/pull/1952",
         summary: "Fixed an unescaped regex dot in the URL builder, shipped in SDK v42.0.0.",
+      },
+    ],
+  },
+  {
+    name: "Hazelcast",
+    repo: "hazelcast/hazelcast",
+    repoUrl: "https://github.com/hazelcast/hazelcast",
+    prs: [
+      {
+        number: "#26654",
+        url: "https://github.com/hazelcast/hazelcast/pull/26654",
+        summary: "Fixes QueryCache recovery and recreation after event loss (landed in master as f1bb2f3).",
       },
     ],
   },
@@ -113,7 +135,7 @@ export function OpenSource() {
           </div>
 
           <p className="text-gray-400 mb-12 max-w-3xl text-lg leading-relaxed">
-            9 merged PRs across 4 projects: Zalando Logbook, LINE Armeria, Picnic Error Prone Support, and Adyen Java API Library.
+            12 merged PRs across 5 projects: Zalando Logbook, Picnic Error Prone Support, LINE Armeria, Adyen Java API Library, and Hazelcast.
           </p>
         </motion.div>
 

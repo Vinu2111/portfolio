@@ -3,27 +3,32 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
-// Reflects only the 9 merged PRs across the 4 open-source projects
+// Reflects only the 12 merged PRs across the 5 open-source projects
 const terminalLines = [
   { type: "command", text: "$ git clone github.com/Vinu2111" },
   { type: "output", text: "Cloning into 'open-source-contributions'..." },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd zalando/logbook && ./mvnw test" },
+  { type: "success", text: "✅ PR #2442 merged — bounded request/response buffering" },
   { type: "success", text: "✅ PR #2301 merged — status-code-aware HTTP logging" },
   { type: "success", text: "✅ PR #2326 merged — JSON formatter non-JSON body fix" },
   { type: "success", text: "✅ PR #2327 merged — @ConditionalOnClass guard without spring-web" },
   { type: "success", text: "✅ PR #2328 merged — CachingHttpResponse attribute fix" },
   { type: "blank", text: "" },
-  { type: "command", text: "$ cd line/armeria && ./gradlew test" },
-  { type: "success", text: "✅ PR #7120 merged — HTTP/2 cipher validation for TLS 1.3" },
-  { type: "success", text: "✅ PR #7126 merged — HTTP/2 error handling on service exception" },
-  { type: "blank", text: "" },
   { type: "command", text: "$ cd error-prone-support && mvn test" },
-  { type: "success", text: "✅ PR #2275 merged — Optional.of(x).orElse(y) rule" },
+  { type: "success", text: "✅ PR #2533 merged — LexicographicalAnnotationListing JDK 27 fix" },
   { type: "success", text: "✅ PR #2291 merged — CollectorMutability JDK unmodifiable collectors" },
+  { type: "success", text: "✅ PR #2275 merged — Optional.of(x).orElse(y) rule" },
+  { type: "blank", text: "" },
+  { type: "command", text: "$ cd line/armeria && ./gradlew test" },
+  { type: "success", text: "✅ PR #7126 merged — HTTP/2 error handling on service exception" },
+  { type: "success", text: "✅ PR #7120 merged — HTTP/2 cipher validation for TLS 1.3" },
   { type: "blank", text: "" },
   { type: "command", text: "$ cd adyen-java-api-library" },
   { type: "success", text: "✅ PR #1952 merged — URL builder regex fix (shipped in v42.0.0)" },
+  { type: "blank", text: "" },
+  { type: "command", text: "$ cd hazelcast && ./mvnw test" },
+  { type: "success", text: "✅ PR #26654 landed — QueryCache recovery (f1bb2f3)" },
 ];
 
 export function Terminal() {
@@ -140,9 +145,9 @@ export function Terminal() {
         </div>
 
         {/* Terminal body */}
-        <div className="p-5 font-mono text-sm h-[440px] overflow-hidden">
+        <div className="p-5 font-mono text-xs h-[520px] overflow-hidden">
           {displayedLines.map((line, i) => (
-            <div key={`${cycleKey}-${i}`} className="min-h-[1.5rem]">
+            <div key={`${cycleKey}-${i}`} className="min-h-[1.25rem]">
               {line.type === "blank" ? (
                 <br />
               ) : (
