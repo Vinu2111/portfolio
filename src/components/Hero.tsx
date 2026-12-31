@@ -72,8 +72,8 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="text-lg text-gray-400 max-w-2xl mb-10 leading-relaxed"
             >
-              {/* Keep bio aligned with 12 merged PRs across 5 projects */}
-              I&apos;m a Java Backend Developer at Wipro building REST APIs with Java 17 and Spring Boot 3 for a telecom order management system across a 7-member backend team. Outside work, I have 12 merged PRs across 5 projects: Zalando Logbook, Picnic Error Prone Support, LINE Armeria, Adyen Java API Library, and Hazelcast.
+              {/* Keep bio aligned with 14 landed PRs across 7 projects */}
+              I&apos;m a Java Backend Developer at Wipro building REST APIs with Java 17 and Spring Boot 3 for a telecom order management system across a 7-member backend team. Outside work, I have 14 landed PRs across 7 projects: Zalando Logbook, Picnic Error Prone Support, LINE Armeria, Adyen Java API Library, Hazelcast, Apache NullAway, and AxonIQ Axon Framework.
             </motion.p>
 
             <motion.div

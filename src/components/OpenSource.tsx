@@ -16,7 +16,7 @@ interface ProjectContributions {
   prs: MergedPr[];
 }
 
-// Source of truth: 12 merged PRs across 5 projects
+// Source of truth: 14 landed PRs across 7 projects
 const mergedProjects: ProjectContributions[] = [
   {
     name: "Zalando Logbook",
@@ -113,6 +113,30 @@ const mergedProjects: ProjectContributions[] = [
       },
     ],
   },
+  {
+    name: "Apache NullAway",
+    repo: "apache/nullaway",
+    repoUrl: "https://github.com/apache/nullaway",
+    prs: [
+      {
+        number: "#1546",
+        url: "https://github.com/apache/nullaway/pull/1546",
+        summary: "Reports an error when @Initializer is used on a constructor.",
+      },
+    ],
+  },
+  {
+    name: "AxonIQ Axon Framework",
+    repo: "AxonIQ/AxonFramework",
+    repoUrl: "https://github.com/AxonIQ/AxonFramework",
+    prs: [
+      {
+        number: "#5405",
+        url: "https://github.com/AxonIQ/AxonFramework/pull/5405",
+        summary: "Allows registering ConfigurationEnhancer instances by name while preserving backward compatibility.",
+      },
+    ],
+  },
 ];
 
 export function OpenSource() {
@@ -135,7 +159,7 @@ export function OpenSource() {
           </div>
 
           <p className="text-gray-400 mb-12 max-w-3xl text-lg leading-relaxed">
-            12 merged PRs across 5 projects: Zalando Logbook, Picnic Error Prone Support, LINE Armeria, Adyen Java API Library, and Hazelcast.
+            14 landed PRs across 7 projects: Zalando Logbook, Picnic Error Prone Support, LINE Armeria, Adyen Java API Library, Hazelcast, Apache NullAway, and AxonIQ Axon Framework.
           </p>
         </motion.div>
 

@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
-// Reflects only the 12 merged PRs across the 5 open-source projects
+// Reflects the 14 landed PRs across the 7 open-source projects
 const terminalLines = [
   { type: "command", text: "$ git clone github.com/Vinu2111" },
   { type: "output", text: "Cloning into 'open-source-contributions'..." },
@@ -29,6 +29,12 @@ const terminalLines = [
   { type: "blank", text: "" },
   { type: "command", text: "$ cd hazelcast && ./mvnw test" },
   { type: "success", text: "✅ PR #26654 landed — QueryCache recovery (f1bb2f3)" },
+  { type: "blank", text: "" },
+  { type: "command", text: "$ cd nullaway && ./gradlew test" },
+  { type: "success", text: "✅ PR #1546 merged — @Initializer on constructor error" },
+  { type: "blank", text: "" },
+  { type: "command", text: "$ cd AxonFramework && ./mvnw test" },
+  { type: "success", text: "✅ PR #5405 merged — register ConfigurationEnhancer by name" },
 ];
 
 export function Terminal() {
@@ -145,7 +151,7 @@ export function Terminal() {
         </div>
 
         {/* Terminal body */}
-        <div className="p-5 font-mono text-xs h-[520px] overflow-hidden">
+        <div className="p-5 font-mono text-xs h-[640px] overflow-hidden">
           {displayedLines.map((line, i) => (
             <div key={`${cycleKey}-${i}`} className="min-h-[1.25rem]">
               {line.type === "blank" ? (
